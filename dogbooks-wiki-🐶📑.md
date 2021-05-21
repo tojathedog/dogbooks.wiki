@@ -9,4 +9,4 @@ i really like ansible and i am used to managing ansible stuff at work in a git r
 no, i just keep my inventory out of this repo because it contains hostnames and vars that are specific to me. my plays and roles will be most useful to anyone else.
 
 ### how good are you with ansible?
-i like to think i'm pretty good. i really like reusable ansible stuff, and making ansible stuff that is easily modded by simply changing vars, like a package list. i also really like reusing snippets in roles and plays (note the "snippets" dir).
+i like to think i'm pretty good. i really like reusable ansible stuff and making ansible stuff that is easily modded by simply changing vars, like a package list. i also really like reusing/importing/including snippets in roles and plays (note the "snippets" dir).
